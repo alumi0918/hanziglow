@@ -1,0 +1,7 @@
+Word Atlas contributors — CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/designfuchen/word-atlas/tree/a921543afba6b9600030f85617ef0a11c6f4ac55/public/sfx
+Unmodified recordings from Word Atlas, embedded in HanziGlow and mixed at playback
+amb-stars.mp3, amb-rain.mp3, amb-sea.mp3, amb-forest.mp3, amb-fire.mp3, amb-voyage.mp3, amb-cafe.mp3, flip.mp3, page.mp3, correct.mp3, wrong.mp3, complete.mp3, streak.mp3, start.mp3, tap.mp3, key.mp3, twinkle.mp3, fly.mp3, ignite.mp3
+
+HanziGlow's welcome, galaxy and story-* files are separate Mandarin recordings generated locally with Qwen3-TTS CustomVoice (Serena).
