@@ -140,7 +140,7 @@ form {
 }
 .bar {
   height: 82px;
-  gap: clamp(30px, 5vw, 85px);
+  gap: clamp(28px, 3vw, 40px);
 }
 .brand {
   font-size: 29px;
@@ -2296,7 +2296,7 @@ label.setting {
 .spellingFix del {
   color: var(--t1);
 }
-@media (max-width: 1270px) {
+@media (max-width: 1400px) {
   .bar {
     gap: 18px;
   }
@@ -2607,5 +2607,332 @@ label.setting {
       opacity: 1;
       transform: scale(1) rotate(0);
     }
+  }
+}
+
+.cardIllustration {
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 1;
+  margin-inline: auto;
+  border-radius: 19px;
+  overflow: hidden;
+}
+.cardIllustration img,
+.cardIllustration canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.cardIllustration canvas {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.portrait .cardIllustration {
+  max-width: 330px;
+}
+.portrait .save {
+  right: calc(50% - min(162px, 43%));
+}
+.prompt .cardIllustration {
+  width: min(100%, 185px);
+}
+.prompt .cardIllustration img {
+  width: 100%;
+}
+@media (max-width: 680px) {
+  .portrait .cardIllustration {
+    max-width: clamp(222px, 68vw, 290px);
+    border-radius: 18px;
+  }
+  .detail .portrait .save {
+    left: 18px;
+    top: 20px;
+    box-shadow: 0 2px 9px #122b4319;
+  }
+  .wide .close {
+    box-shadow: 0 2px 9px #122b4319;
+  }
+}
+.atlasSky .pageHead,
+.atlasSky .topicRow > div {
+  display: none;
+}
+.atlasSky .topicRow {
+  margin: 0 0 12px;
+  justify-content: flex-start;
+}
+.atlasSky .topicRow > button[aria-pressed] {
+  background: none;
+  border: 0;
+  color: var(--ink);
+  padding: 0 0 2px;
+  font-size: 14px;
+}
+.galaxy {
+  background: #05091a;
+  color: #f3f6ff;
+  box-shadow: 0 12px 38px #05133322;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+}
+.galaxy.expanded {
+  position: fixed;
+  inset: 0;
+  z-index: 95;
+  border-radius: 0;
+  padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  overflow: auto;
+}
+.galaxy .mapTitle {
+  gap: 8px;
+  padding: 24px 30px 0;
+  z-index: 1;
+}
+.galaxy .mapTitle h2 {
+  font-size: clamp(23px, 3.1vw, 34px);
+  line-height: 1.18;
+  font-weight: 500;
+}
+.galaxy .mapTitle p {
+  font-size: 14px;
+  color: #bfcbdf;
+  margin: 4px 0 0;
+}
+.mapTitle .goldDot {
+  color: #ffdc92;
+}
+.galaxy .mapTitle button,
+.topicRail > button {
+  display: grid;
+  place-items: center;
+  color: #dbe4fb;
+  background: #ffffff09;
+  border: 1px solid #d6e8ff30;
+  border-radius: 50%;
+  height: 38px;
+  width: 38px;
+  padding: 0;
+  flex: none;
+}
+.galaxy button:hover {
+  background-color: #ffffff18;
+  border-color: #ffffff60;
+}
+.galaxy .mapTitle svg,
+.topicRail > button svg {
+  height: 18px;
+  width: 18px;
+}
+.galaxy canvas {
+  height: clamp(382px, min(43vw, 56svh), 620px);
+  display: block;
+  max-width: none;
+  mask-image: linear-gradient(
+    to bottom,
+    transparent,
+    #000 8%,
+    #000 92%,
+    transparent
+  );
+}
+.galaxy.expanded canvas {
+  height: auto;
+  min-height: 265px;
+  flex: 1 1 0;
+}
+.skyHint {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  color: #b3c1d7;
+  font-size: 13px;
+  margin: -5px 0 15px;
+}
+.galaxy .mapBottom {
+  display: block;
+  padding: 0;
+  border-color: #bed7ff20;
+}
+.topicRail {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background: #0b1327;
+}
+.topicRail > button {
+  width: 32px;
+  height: 32px;
+  background: none;
+  border: 0;
+}
+.galaxy .legend {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 6px;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  flex: 1;
+}
+.galaxy .legend::-webkit-scrollbar {
+  display: none;
+}
+.galaxy .legend button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+  color: #c9d3e9;
+  background: none;
+  border: 1px solid transparent;
+  padding: 8px 13px;
+  font-size: 14px;
+}
+.galaxy .legend button i {
+  background: var(--star);
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  box-shadow: 0 0 9px var(--star);
+}
+.galaxy .legend button[aria-pressed="true"] {
+  border-color: #ffdd9966;
+  background: #ffd58811;
+  color: #ffe0ac;
+}
+.galaxy .legend button:hover {
+  background-color: #ffffff14;
+}
+.galaxy .current {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px 30px;
+  background: #0e192e;
+  border-top: 1px solid #bed7ff17;
+}
+.galaxy .current > div {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  justify-items: start;
+  gap: 2px;
+}
+.galaxy .current img {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+}
+.galaxy .current small {
+  font-size: 12px;
+  color: #aebeda;
+}
+.galaxy .current select {
+  min-width: 0;
+  width: auto;
+  max-width: 100%;
+  background: #0e192e;
+  color: white;
+  border: 0;
+  font:
+    600 17px DM,
+    sans-serif;
+  padding: 0;
+  cursor: pointer;
+  text-overflow: ellipsis;
+  border-radius: 0;
+}
+.galaxy .current button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #172338;
+  background: #ffda9b;
+  padding: 10px 19px;
+  font-weight: 700;
+}
+@media (max-width: 760px) {
+  .galaxy .mapTitle {
+    padding: 18px 16px 0;
+  }
+  .galaxy .mapTitle > div:last-child {
+    gap: 4px;
+  }
+  .galaxy .mapTitle button {
+    width: 34px;
+    height: 34px;
+  }
+  .galaxy .mapTitle button svg {
+    width: 16px;
+  }
+  .galaxy canvas {
+    height: clamp(300px, min(94vw, 49svh), 440px);
+  }
+  .topicRail {
+    padding: 10px 3px;
+    gap: 0;
+  }
+  .topicRail > button {
+    width: 25px;
+  }
+  .galaxy .legend button {
+    padding: 7px 10px;
+    font-size: 13px;
+  }
+  .galaxy .current {
+    padding: 13px;
+    gap: 10px;
+  }
+  .galaxy .current img {
+    width: 44px;
+    height: 44px;
+    border-radius: 11px;
+  }
+  .galaxy .current button {
+    padding: 9px 12px;
+    gap: 5px;
+  }
+  .galaxy .current select {
+    font-size: 16px;
+  }
+  .galaxy .current small {
+    font-size: 11px;
+  }
+  .skyHint {
+    font-size: 12px;
+  }
+}
+@media (max-width: 570px) {
+  .galaxy .mapTitle {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 11px;
+  }
+  .galaxy .mapTitle > div:first-child {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4px;
+    flex-wrap: wrap;
+  }
+  .galaxy .mapTitle h2 {
+    font-size: 22px;
+  }
+  .galaxy .mapTitle p {
+    font-size: 12px;
+  }
+  .galaxy .mapTitle > div:last-child {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 8px;
+  }
+  .galaxy .mapTitle button:nth-child(4) {
+    margin-left: auto;
   }
 }
