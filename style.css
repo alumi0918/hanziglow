@@ -1198,6 +1198,13 @@ form {
   }
 }
 
+.voiceCredit {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 4px 0 10px;
+}
+
 .exportCard {
   padding: 6px;
   background: var(--wash);
@@ -1396,7 +1403,7 @@ label.setting {
 .mapLink {
   background-image:
     linear-gradient(90deg, #061532f5, #112a48d4 32%, #0a12232b),
-    url("hero.webp?v=1.7.0");
+    url("hero.webp?v=1.7.1");
   background-position: center 45%;
   background-size: cover;
   width: 100%;
