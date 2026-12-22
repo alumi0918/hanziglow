@@ -1204,6 +1204,44 @@ form {
   line-height: 1.5;
   margin: 4px 0 10px;
 }
+.credits {
+  line-height: 1.55;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+.credits h2 {
+  padding-right: 30px;
+  line-height: 1.15;
+}
+.credits h3 {
+  font-size: 16px;
+  margin: 18px 0 4px;
+}
+.credits p {
+  margin: 10px 0 16px;
+}
+.credits a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.credits details {
+  border-top: 1px solid var(--line);
+}
+.credits summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 12px 0;
+}
+.credits pre {
+  white-space: pre-wrap;
+  font: 13px/1.55 ui-monospace, monospace;
+  background: var(--wash);
+  padding: 12px;
+  max-height: 40vh;
+  overflow: auto;
+  border-radius: 10px;
+}
 
 .exportCard {
   padding: 6px;
@@ -1403,7 +1441,7 @@ label.setting {
 .mapLink {
   background-image:
     linear-gradient(90deg, #061532f5, #112a48d4 32%, #0a12232b),
-    url("hero.webp?v=1.7.2");
+    url("hero.webp?v=1.7.3");
   background-position: center 45%;
   background-size: cover;
   width: 100%;
