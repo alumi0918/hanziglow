@@ -6,6 +6,10 @@ Explore 1,009 illustrated vocabulary cards across 15 everyday topics. Learn all 
 
 Study progress is stored in your current browser. Use Profile to export a backup before switching devices. Audio and illustrations are generated, and some readings may need review.
 
+## Mandarin audio
+
+The 4,036 card recordings use CosyVoice V3 Plus. Long Anhuan reads the vocabulary, slow practice and first example. Long Anyang reads the second example. The recordings are pre-generated and play without an API key.
+
 ## Credits
 
 Music and sound effects by the [Word Atlas contributors](https://github.com/designfuchen/word-atlas), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [recording credits](sfx/CREDITS.txt) and the license notices embedded in index.html. HanziGlow is an independent learning project.
